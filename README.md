@@ -186,7 +186,7 @@ This project uses:
 
 **Nidal Saleh**
 
-Artificial Intelligence Developer
+Artificial Intelligence Engineer
 
 
  **LinkedIn**
